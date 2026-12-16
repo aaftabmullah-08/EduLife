@@ -58,4 +58,4 @@ Plain HTML, CSS and JavaScript. Web Crypto for encryption, IndexedDB for storage
 
 ## License
 
-Choose a license when you decide how to share it (for example MIT).
+License MIT.
